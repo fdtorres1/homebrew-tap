@@ -1,6 +1,6 @@
 cask "agentmeter" do
-  version "1.13.0"
-  sha256 "987cc5b9b03244af6c5fdd2717522de656332643acaa529935f33f3ff6652dd2"
+  version "1.13.1"
+  sha256 "a94b3a2e3a050f95b5882e1d200a13f3776fc01bfa57e8e76cce22e90bb6b168"
 
   url "https://github.com/fdtorres1/AgentMeter/releases/download/v#{version}/AgentMeter.zip"
   name "AgentMeter"
